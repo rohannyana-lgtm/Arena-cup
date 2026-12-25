@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Arena Cup</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Ubuntu:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <strong>Arena Cup</strong>
+    <button id="menu" type="button">Menu</button>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="register.html">Register</a>
+      <a href="players.html">Players</a>
+      <a href="teams.html">Teams</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="scores.html">Scores</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="rules.html">Rules</a>
+      <a href="gallery.html">Games</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Arena Cup 2026</h1>
+    <img class="pic" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/1st_SOPS_prevails_in_esports_championship_%284725559%29.jpg" alt="Esports championship">
+    <p>A gaming tournament for students. Sign up, join a team and check the leaderboard after each match.</p>
+    <p>
+      <a class="button" href="register.html">Join the tournament</a>
+    </p>
+    <section class="grid" id="stats" aria-label="Tournament statistics"></section>
+    <p><button id="demo" type="button">Load sample tournament</button></p>
+    <h2>How it works</h2>
+    <ol>
+      <li><a href="register.html">Register</a> with your name and gamer tag.</li>
+      <li><a href="teams.html">Create or join a team</a>.</li>
+      <li><a href="schedule.html">Schedule a match</a> and <a href="scores.html">enter the score</a>.</li>
+      <li>See your rank on the <a href="leaderboard.html">leaderboard</a>.</li>
+    </ol>
+    <h2>Games</h2>
+    <div class="grid">
+      <div class="card">
+        <img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Opera_Game%2C_1858.gif" alt="Chess">
+        <h3>Chess</h3>
+        <p>Plan ahead and protect your king.</p>
+      </div>
+      <div class="card">
+        <img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Controller_%28Unsplash%29.jpg/1280px-Controller_%28Unsplash%29.jpg" alt="Rocket Racing">
+        <h3>Rocket Racing</h3>
+        <p>Fast laps and tight corners.</p>
+      </div>
+      <div class="card">
+        <img class="thumb" src="https://upload.wikimedia.org/wikipedia/commons/0/09/Rubik-cube-1980-no-logo.jpg" alt="Puzzle Duel">
+        <h3>Puzzle Duel</h3>
+        <p>Solve the board before your rival does.</p>
+      </div>
+    </div>
+    <h2>Coming up</h2>
+    <p id="countdown"></p>
+    <ul id="upcoming"></ul>
+    <h2>Chess replay</h2>
+    <img class="game" src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Kasparov%27s_Immortal.gif" alt="Animated chess game">
+  </main>
+  <footer>&copy; 2026 Arena Cup</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

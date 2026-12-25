@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Arena Cup</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Ubuntu:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <strong>Arena Cup</strong>
+    <button id="menu" type="button">Menu</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="register.html">Register</a>
+      <a href="players.html">Players</a>
+      <a href="teams.html">Teams</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="scores.html">Scores</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="rules.html">Rules</a>
+      <a href="gallery.html">Games</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact us</h1>
+    <img class="pic" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/MX_brown_key_switches.jpg/1280px-MX_brown_key_switches.jpg" alt="Keyboard switches">
+    <form class="card" id="contactForm" novalidate>
+      <label for="name">Your name</label>
+      <input id="name" name="name" required type="text">
+      <label for="email">Email</label>
+      <input id="email" name="email" required type="email">
+      <label for="text">Message</label>
+      <textarea id="text" minlength="10" name="text" required rows="5"></textarea>
+      <button type="submit">Send</button>
+      <p class="message" role="status"></p>
+    </form>
+  </main>
+  <footer>&copy; 2026 Arena Cup</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
